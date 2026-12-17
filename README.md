@@ -1,4 +1,4 @@
-# Thinking.in — React website starter
+# thinkbn.in — React website starter
 
 A responsive React + Vite company website and future application landing page.
 
@@ -21,11 +21,11 @@ Run `npm run build`. The production website is generated in `dist/`.
 6. Build output directory: `dist`
 7. Deploy.
 
-## Connect thinking.in
-In your Pages project, open Custom domains > Set up a custom domain and enter `thinking.in` (also add `www.thinking.in` if desired). Follow Cloudflare's instructions to add the domain and update the nameservers at Hostinger if Cloudflare asks you to. DNS changes can take time to propagate.
+## Connect thinkbn.in
+In your Pages project, open Custom domains > Set up a custom domain and enter `thinkbn.in` (also add `www.thinkbn.in` if desired). Follow Cloudflare's instructions to add the domain and update the nameservers at Hostinger if Cloudflare asks you to. DNS changes can take time to propagate.
 
 ## Important before launch
-- Replace `hello@thinking.in` with the email address you actually use, if different.
+- Replace `hello@thinkbn.in` with the email address you actually use, if different.
 - The contact form opens the visitor's email app; it does not store or send messages itself.
 - Replace placeholder company/product copy with your final legal company name, address and product details.
 - This is the public marketing site. Add authentication and a separate protected app route/backend when you are ready. Do not put secrets or API keys in frontend code.

@@ -11,9 +11,9 @@ function App() {
   function submitContact(e) {
     e.preventDefault();
     const data = new FormData(e.currentTarget);
-    const subject = encodeURIComponent(`Thinking.in enquiry — ${data.get('name')}`);
+    const subject = encodeURIComponent(`thinkbn.in enquiry — ${data.get('name')}`);
     const body = encodeURIComponent(`Name: ${data.get('name')}\nEmail: ${data.get('email')}\n\n${data.get('message')}`);
-    window.location.href = `mailto:hello@thinking.in?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:hello@thinkbn.in?subject=${subject}&body=${body}`;
     setSent(true);
   }
 
@@ -21,7 +21,7 @@ function App() {
     <div className="site-shell">
       <header className="nav-wrap">
         <nav className="nav container">
-          <a className="brand" href="#home" aria-label="Thinking.in home"><span className="brand-mark">T<span>.</span></span><span>thinking<span className="brand-dot">.</span>in</span></a>
+          <a className="brand" href="#home" aria-label="thinkbn.in home"><span className="brand-mark">T<span>.</span></span><span>thinkbn<span className="brand-dot">.</span>in</span></a>
           <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">{menuOpen ? '✕' : '☰'}</button>
           <div className={`nav-links ${menuOpen ? 'open' : ''}`}>
             <a href="#about" onClick={() => setMenuOpen(false)}>About</a>
@@ -51,7 +51,7 @@ function App() {
             <div className="float-card card-bottom"><span className="tiny-grid">▦</span> BUILD USEFULLY <b>02</b></div>
             <div className="spark spark-one">✳</div><div className="spark spark-two">✧</div>
           </div>
-          <div className="hero-index"><span>01 / 03</span><span className="index-line"></span><span>THINKING IN MOTION</span></div>
+          <div className="hero-index"><span>01 / 03</span><span className="index-line"></span><span>thinkbn IN MOTION</span></div>
         </section>
 
         <section className="ticker" aria-label="Our approach"><div className="ticker-track"><span>THINK DEEPLY</span><i>✳</i><span>DESIGN WITH PURPOSE</span><i>✳</i><span>ENGINEER FOR IMPACT</span><i>✳</i><span>KEEP MOVING FORWARD</span><i>✳</i><span>THINK DEEPLY</span><i>✳</i></div></section>
@@ -60,7 +60,7 @@ function App() {
           <div className="section-kicker">01 — WHO WE ARE</div>
           <div className="about-grid">
             <h2>Curiosity is our<br /><span className="muted">starting point.</span></h2>
-            <div className="about-text"><p className="large-copy">Thinking.in is a technology venture built around a simple belief: better questions lead to better solutions.</p><p>We bring together product thinking, software engineering and emerging technology to create experiences that are clear, dependable and genuinely useful.</p><a className="text-link" href="#contact">Have an idea? Let's explore it <Arrow /></a></div>
+            <div className="about-text"><p className="large-copy">thinkbn.in is a technology venture built around a simple belief: better questions lead to better solutions.</p><p>We bring together product thinkbn, software engineering and emerging technology to create experiences that are clear, dependable and genuinely useful.</p><a className="text-link" href="#contact">Have an idea? Let's explore it <Arrow /></a></div>
           </div>
         </section>
 
@@ -85,7 +85,7 @@ function App() {
               <a className="button button-outline" href="#contact">Discuss a collaboration <Arrow /></a>
             </div>
             <div className="product-panel">
-              <div className="panel-top"><span className="panel-label">THINKING.IN / LABS</span><span className="live-label"><i></i> EXPLORING</span></div>
+              <div className="panel-top"><span className="panel-label">thinkbn.IN / LABS</span><span className="live-label"><i></i> EXPLORING</span></div>
               <div className="signal-visual"><div className="signal-ring r1"></div><div className="signal-ring r2"></div><div className="signal-ring r3"></div><div className="signal-center">T<span>.</span></div><div className="signal-wave"></div></div>
               <div className="panel-bottom"><div><span className="panel-small">RESEARCH DIRECTION</span><strong>Connected intelligence</strong></div><span className="panel-arrow">↗</span></div>
               <div className="panel-foot">Early-stage exploration · Product development</div>
@@ -106,19 +106,19 @@ function App() {
 
         <section className="contact-section" id="contact">
           <div className="container contact-grid">
-            <div><div className="section-kicker">05 — START A CONVERSATION</div><h2>Have a good<br /><span className="gradient-text">question?</span></h2><p>Tell us what you're thinking. We're open to ideas, collaborations and interesting problems.</p><a className="email-link" href="mailto:hello@thinking.in">hello@thinking.in <Arrow /></a></div>
+            <div><div className="section-kicker">05 — START A CONVERSATION</div><h2>Have a good<br /><span className="gradient-text">question?</span></h2><p>Tell us what you're thinkbn. We're open to ideas, collaborations and interesting problems.</p><a className="email-link" href="mailto:hello@thinkbn.in">hello@thinkbn.in <Arrow /></a></div>
             <form className="contact-form" onSubmit={submitContact}>
               <label>Your name<input name="name" placeholder="How should we call you?" required /></label>
               <label>Email address<input name="email" type="email" placeholder="you@example.com" required /></label>
-              <label>What are you thinking about?<textarea name="message" rows="3" placeholder="A little about your idea or project..." required /></label>
+              <label>What are you thinkbn about?<textarea name="message" rows="3" placeholder="A little about your idea or project..." required /></label>
               <button className="button button-primary submit-button" type="submit">Send an enquiry <Arrow /></button>
-              {sent && <p className="form-note">Your email app should open with the enquiry prepared. If it doesn't, write to hello@thinking.in.</p>}
+              {sent && <p className="form-note">Your email app should open with the enquiry prepared. If it doesn't, write to hello@thinkbn.in.</p>}
             </form>
           </div>
         </section>
       </main>
 
-      <footer className="footer"><div className="container footer-inner"><a className="brand" href="#home"><span className="brand-mark">T<span>.</span></span><span>thinking<span className="brand-dot">.</span>in</span></a><span className="footer-copy">Ideas into intelligent products.</span><div className="footer-right"><span>© {new Date().getFullYear()} Thinking.in</span><a href="#home">Back to top ↑</a></div></div></footer>
+      <footer className="footer"><div className="container footer-inner"><a className="brand" href="#home"><span className="brand-mark">T<span>.</span></span><span>thinkbn<span className="brand-dot">.</span>in</span></a><span className="footer-copy">Ideas into intelligent products.</span><div className="footer-right"><span>© {new Date().getFullYear()} thinkbn.in</span><a href="#home">Back to top ↑</a></div></div></footer>
     </div>
   );
 }
